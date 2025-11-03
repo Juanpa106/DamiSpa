@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "639320021323",
+    "firebase_url": "https://damispadb-21404-default-rtdb.firebaseio.com",
+    "project_id": "damispadb-21404",
+    "storage_bucket": "damispadb-21404.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:639320021323:android:430522ce632a9fa0cbb0ce",
+        "android_client_info": {
+          "package_name": "com.example.demi_spa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDghCI0ktzlP3bLBy6WecK5AwajU90NoaY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
