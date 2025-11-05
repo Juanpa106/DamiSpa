@@ -62,7 +62,7 @@ class AgendaScreen extends StatelessWidget {
                     ),
                   ),
                   child: StreamBuilder<List<Reservation>>(
-                    stream: firestore.streamAllReservations(user.uid),
+                    stream: firestore.streamTodayReservations(user.uid),
                     builder: (context, snapshot) {
                       if (snapshot.connectionState == ConnectionState.waiting) {
                         return const Center(

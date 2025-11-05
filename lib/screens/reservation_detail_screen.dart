@@ -44,7 +44,7 @@ class ReservationDetailScreen extends StatelessWidget {
                       ElevatedButton.styleFrom(backgroundColor: Colors.green),
                   onPressed: () async {
                     await firestore.updateReservationStatus(
-                        reserva.id!, 'completada');
+                        reserva.id, 'completada');
                     Navigator.pop(context);
                     ScaffoldMessenger.of(context).showSnackBar(
                         const SnackBar(content: Text("Reserva completada ✅")));
@@ -57,7 +57,7 @@ class ReservationDetailScreen extends StatelessWidget {
                       ElevatedButton.styleFrom(backgroundColor: Colors.red),
                   onPressed: () async {
                     await firestore.updateReservationStatus(
-                        reserva.id!, 'cancelada');
+                        reserva.id, 'cancelada');
                     Navigator.pop(context);
                     ScaffoldMessenger.of(context).showSnackBar(
                         const SnackBar(content: Text("Reserva cancelada ❌")));

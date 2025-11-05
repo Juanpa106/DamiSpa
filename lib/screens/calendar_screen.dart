@@ -27,7 +27,7 @@ class _CalendarScreenState extends State<CalendarScreen> {
   }
 
   void _loadReservations() {
-    _firestore.streamTodayReservations(_user.uid).listen((reservas) {
+    _firestore.streamAllReservations(_user.uid).listen((reservas) {
       setState(() {
         _events = {};
         for (var r in reservas) {
@@ -81,7 +81,7 @@ class _CalendarScreenState extends State<CalendarScreen> {
                 ),
               ),
 
-              // 🔹 Contenedor blanco inferior
+              // Contenedor blanco inferior
               Expanded(
                 child: Container(
                   width: double.infinity,

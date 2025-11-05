@@ -317,7 +317,7 @@ class _HomeScreenState extends State<HomeScreen> {
                                           ),
                                         ),
                                         Text(
-                                          "${r.clienteNombre} • ${horaStr}",
+                                          "${r.clienteNombre} • $horaStr",
                                           style: TextStyle(
                                             fontSize: 14,
                                             color: Colors.grey[700],
